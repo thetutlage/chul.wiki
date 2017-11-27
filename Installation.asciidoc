@@ -1,0 +1,19 @@
+This guide shows you how to install `chul` and build documentation websites.
+
+Chul is a command line tool, which has handful of commands to init a new project and build it for production/development.
+
+[source, bash]
+----
+npm i -g chul
+
+# inside your project
+npm i --save-dev chul
+----
+
+== Creating new project
+The below command will create a config file with couple of directories, to be used for defining pages and content.
+
+[source, bash]
+----
+chul init
+----
